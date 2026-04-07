@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manage Article</title>
+    <link rel="stylesheet" href="../css/article_manage.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body>
+    <header>
+      <div class="header-right">
+        <div class="icon">
+            <i class="fa-regular fa-envelope"></i>
+            <i class="fa-regular fa-bell"></i>
+        </div>
+        <div class="user">
+          <img
+            src="../PICTURE/avatar.jpg"
+            alt="User Avatar"
+            class="user-avatar"
+          />
+          <div class="dropdown">
+            <div class="user-info">
+              <img src="../PICTURE/avatar.jpg" />
+              <div>
+                <strong id="userName"></strong>
+                <p id="userEmail"></p>
+              </div>
+            </div>
+            <ul>
+              <li>View profile</li>
+              <li>Update profile picture</li>
+              <li>Change password</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-container">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <nav>
+          <a href="../HTML/users_manage.html" class="nav-item">
+            <img src="../PICTURE/Users_Group.png" alt="Manage Users" />
+            <span>Manage Users</span>
+          </a>
+
+          <a href="../HTML/entries_manage.html" class="nav-item">
+            <img src="../PICTURE/Book.png" alt="Manage Entries" />
+            <span>Manage Entries</span>
+          </a>
+
+          <a href="../HTML/article_manage.html" class="nav-item active">
+            <img src="../PICTURE/Book_Open.png" alt="Manage Article" />
+            <span>Manage Article</span>
+          </a>
+
+          <a href="../HTML/login.html" class="nav-item logout">
+            <img src="../PICTURE/Log_Out.png" alt="Log out" />
+            <span>Log out</span>
+          </a>
+        </nav>
+      </div>
+
+      <section class="content">
+        <div class="content-header">
+          <button class="btn-add">Add new article</button>
+          <h1>Manage post</h1>
+        </div>
+
+        <div class="table-card">
+          <table>
+            <thead>
+              <tr>
+                <th>Picture</th>
+                <th>Title</th>
+                <th>Theme</th>
+                <th>Content</th>
+                <th>Status</th>
+                <th>Manage status</th>
+                <th>Manage post</th>
+              </tr>
+            </thead>
+            <tbody>
+            </tbody>
+          </table>
+
+          <!-- Page -->
+          <div id="menu">
+            <button><i class="fa-solid fa-arrow-left"> </i>Previous</button>
+            <p>1/10</p>
+            <button>Next<i class="fa-solid fa-arrow-right"> </i></button>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="../JS/article_manage.js"></script>
+  </body>
+</html>

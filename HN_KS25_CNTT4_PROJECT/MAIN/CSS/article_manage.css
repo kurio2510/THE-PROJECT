@@ -1,0 +1,296 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+}
+i{
+  color: white;
+}
+i:hover{
+  cursor: pointer;
+}
+
+/* Header */
+header {
+  height: 70px;
+  background: #1d1c1c;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 0 50px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.header-right{
+  display: flex;
+  align-items: center;
+}
+
+.icon{
+  font-size: x-large;
+  word-spacing: 30px;
+  padding-right: 30px;
+}
+
+.user {
+    position: relative;
+}
+
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* dropdown */
+.dropdown {
+    position: absolute;
+    top: 45px;
+    right: 0;
+    width: 220px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    display: none;
+}
+
+.user:hover .dropdown {
+    display: block;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.user-info img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+.dropdown ul {
+    list-style: none;
+    padding-right: 40px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.dropdown ul li {
+    padding: 10px;
+    transition: ease-in 0.2s;
+}
+
+.dropdown ul li:hover {
+    background: #eee;
+}
+/* Main Layout */
+.main-container {
+  display: flex;
+  padding: 30px 50px;
+  gap: 40px;
+  min-height: calc(100vh - 70px);
+}
+
+.sidebar {
+  width: 240px;
+  flex-shrink: 0;
+}
+
+/* Sidebar chung */
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  background: #eef2ff;
+  transition: all 0.3s ease;
+}
+
+nav a{
+  border: rgb(78, 120, 255) solid 1px;
+}
+
+.nav-item:hover {
+  background: #e0e7ff;
+  transform: translateX(4px);
+}
+
+.nav-item.active {
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  color: #1976d2;
+  font-weight: 600;
+}
+
+.nav-item.logout {
+  margin-top: 40px;
+  color: #e53935;
+  border: rgb(255, 63, 63) solid 1px;
+}
+
+.nav-item img {
+  width: 24px;
+  height: 24px;
+}
+
+/* Content */
+.content {
+  flex: 1;
+}
+
+.content-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.content-header h1 {
+  font-size: 26px;
+  color: #2c3e50;
+}
+
+.btn-add {
+  background: #5c67f2;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* Table */
+.table-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+  border: #1976d2 solid 1px;
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  padding: 18px 20px;
+  text-align: left;
+  font-size: 14.5px;
+  color: #666;
+  background: #fafbfc;
+  border-bottom: 1px solid #eee;
+}
+
+td {
+  padding: 16px 20px;
+  border-bottom: 1px solid #eee;
+  font-size: 14.5px;
+}
+
+.row-thumb {
+  width: 65px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.bold {
+  font-weight: 500;
+}
+.text-muted {
+  color: #777;
+}
+
+.text-limit {
+  max-width: 150px;   
+  white-space: nowrap;  
+  overflow: hidden;      
+  text-overflow: ellipsis; 
+}
+
+/* Status */
+.status-tag {
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.status-tag.public {
+  background: #e6fcf5;
+  color: #0ca678;
+}
+
+.status-tag.private {
+  background: #fff5f5;
+  color: #fa5252;
+}
+
+.status-dropdown {
+  padding: 6px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-edit {
+  background: #40c057;
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-delete {
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Page */
+#menu{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 50px;
+}
+#menu button{
+    background-color: white;
+    border: none;
+}
+button:hover{
+  cursor: pointer;
+}
+/* edit */
+.swal-form input, select{
+  width: 80%;
+}

@@ -1,0 +1,123 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #1a2332; 
+  overflow: hidden;
+}
+
+.register-wrapper {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 10% 20%, #1e293b 0%, #0f172a 100%);
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, #9d26d1 0%, #6a1b9a 100%);
+  filter: blur(5px);
+  z-index: 1;
+}
+
+.blob-1 {
+  width: 160px;
+  height: 160px;
+  top: 10%;
+  left: 20%;
+}
+
+.blob-2 {
+  width: 250px;
+  height: 200px;
+  bottom: 10%;
+  right: 5%;
+  transform: rotate(-15deg);
+}
+
+.main-layout {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  height: 100%;
+  align-items: center; 
+  justify-content: flex-end; 
+  padding-right: 8%; 
+}
+
+.form-card {
+  width: 100%;
+  max-width: 450px;
+  background-color: #f0f2f5; 
+  padding: 50px 40px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  height: auto;
+}
+
+.name-row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.input-unit {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+  flex: 1;
+}
+
+.input-unit.full-width {
+  width: 100%;
+}
+
+.input-unit input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+}
+
+.input-unit label {
+  margin-top: 5px;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.action-area {
+  margin-top: 20px;
+}
+
+.btn-signup {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-signup:hover {
+  background-color: #0b5ed7;
+}
+
+.footer-link {
+  margin-top: 25px;
+  font-size: 0.9rem;
+}
+
+a {
+  color: #dc3545;
+  text-decoration: none;
+  font-weight: bold;
+}

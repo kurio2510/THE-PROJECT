@@ -1,0 +1,331 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px; 
+    line-height: 1.5; 
+    background-color: #c1c1c1;
+    max-width: 1200px;
+}
+button{
+    cursor: pointer;
+}
+i{
+   cursor: pointer; 
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 10px;
+    background: #0b5fddc3;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+header:hover{
+    background-color: #0b5fdd;
+}
+
+#search{
+    position: absolute;
+    right: 440px;
+    transition: 0.3s;
+}
+
+#search:hover{
+    transform:scale(1.2);
+    color: white;
+    cursor: pointer;
+}
+
+header input {
+    width: 500px;
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+.user {
+    position: relative;
+}
+
+.user img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    line-height: 6px;
+}
+
+.user-info img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+#userEmail{
+    font-size: x-small;
+    color: rgba(88, 88, 88, 0.8);
+}
+
+.user-info p {
+    font-size: 12px;
+    color: gray;
+    line-height: 20px;
+}
+/* dropdown */
+.dropdown {
+    position: absolute;
+    top: 45px;
+    right: 0;
+    width: 220px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    display: none;
+}
+
+.user:hover .dropdown {
+    display: block;
+}
+
+.dropdown ul {
+    list-style: none;
+    padding-right: 40px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.dropdown ul li {
+    padding: 10px;
+    transition: ease-in 0.2s;
+}
+
+.dropdown ul li:hover {
+    background: #eee;
+}
+/* POST */
+.post {
+    width: 90%;
+    background: #1f1f1f;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    margin: 66px 16% 0px;
+    color: white;
+}
+#return{
+    text-decoration: none;
+    color: white;
+}
+#return:hover{
+    color: #8c8c8c;
+}
+.post-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.avatar img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #888;
+    margin-right: 10px;
+}
+
+.user-infos {
+    flex: 1;
+}
+
+.username {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.time {
+    font-size: 12px;
+    color: #bebfc3;
+}
+
+.post-content {
+    font-size: 14px;
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+.post-image {
+    width: 100%;
+    height: 300px;
+    background: #1f1f1f;
+    border-radius: 8px;
+    margin-top: 10px;
+    border: rgb(100, 100, 100) solid 1px;
+}
+.post-image img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    image-rendering: auto;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.action-btn {
+    flex: 1;
+    text-align: center;
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.2s;
+}
+
+.action-btn:hover {
+    background: #3a3b3c;
+}
+
+/* Comment section */
+
+.posts {
+  width: 90%;
+  background: #333333;
+  padding: 15px;
+  margin: -15px 16% 0px;
+  color: white;
+  border-radius: 0px 0px 10px 10px;
+}
+
+/* COMMENTS */
+/* .comments {
+  display: none;
+  margin-top: 15px;
+  animation: fadeIn 0.3s ease;
+} */
+
+/* .comments.show {
+  display: block;
+} */
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.comment {
+  display: flex;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.avatars {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #ff7a18, #ffb347);
+  margin-right: 10px;
+}
+
+.avatars.small {
+  width: 28px;
+  height: 28px;
+}
+
+.bubble {
+  background: #3a3b3c;
+  padding: 10px 12px;
+  border-radius: 18px;
+  max-width: 75%;
+}
+
+.name {
+  font-weight: bold;
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+.text {
+  font-size: 14px;
+}
+
+.meta {
+  font-size: 12px;
+  color: #b0b3b8;
+  margin-top: 4px;
+}
+
+.meta:hover{
+    cursor: pointer;
+}
+
+.reply {
+  margin-left: 45px;
+}
+
+.delete-btn {
+    margin-top: 27px;
+  margin-left: 8px;
+  opacity: 0;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 16px;
+}
+
+.comment:hover .delete-btn {
+  opacity: 1;
+}
+
+.delete-btn:hover {
+  transform: scale(1.2);
+}
+
+/* INPUT */
+.comment-input {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 8px;
+}
+
+.comment-input input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  background: #3a3b3c;
+  color: white;
+}
+
+.comment-input button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 15px;
+  background: #2374e1;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.comment-input button:hover {
+  background: #1b5fc1;
+}

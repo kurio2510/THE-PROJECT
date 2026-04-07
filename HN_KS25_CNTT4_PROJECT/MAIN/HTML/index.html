@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rikkei_Edu_Blog</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+    <img src="../PICTURE/Logo.png" alt="">
+    <div class="search-bar">
+        <input type="text" placeholder="Search for articles ...">
+        <img src="../PICTURE/Vector.png" alt="" id="search">
+    </div>
+
+    <!-- Before login -->
+    <div id="auth-buttons">
+        <a href="register.html"><button>Sign up</button></a>
+        <a href="login.html"><button>Sign in</button></a>
+    </div>
+
+    <!-- After login -->
+    <div class="user" id="user-menu" style="display: none;">
+        <img src="../PICTURE/avatar.jpg" id="avatar"/>
+
+        <div class="dropdown">
+            <div class="user-info">
+                <img src="../PICTURE/avatar.jpg" />
+                <div>
+                    <strong id="userName"></strong>
+                    <p id="userEmail"></p>
+                </div>
+            </div>
+            <ul>
+                <li><a href="../HTML/profile.html">View profile</a></li>
+                <li>Update profile picture</li>
+                <li>Change password</li>
+                <li id="logoutBtn">Log out</li>
+            </ul>
+        </div>
+    </div>
+</header>
+    <main>
+        <h1>RIKKEI_EDU_BLOG</h1>
+    </main>
+    <section>
+        <h2>LIST OF ARTICLE</h2>
+        <div class="container">
+            <div class="grid">
+
+                <div class="card">
+                    <img src="../PICTURE/main1.png" alt="">
+                    <div class="content">
+                        <p class="date">Date: 2025-02-25</p>
+                        <h3><a href="FullDetail.html">A Productive Day at Work</a></h3>
+                        <p class="desc">
+                            Today was a really productive day at work. I managed to finish a report ahead of schedule and received positive feedback from my manager.
+                        </p>
+                        <div class="bottom">
+                            <span class="tag">Daily Journal</span>
+                            <a href="#">Edit your post</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="../PICTURE/main2.png" alt="">
+                    <div class="content">
+                        <p class="date">Date: 2025-02-24</p>
+                        <h3><a href="Form.html">My First Job Interview Experience</a></h3>
+                        <p class="desc">
+                            I had my first job interview today! I was nervous at first, but as the conversation went on, I felt more confident. 
+                        </p>
+                        <div class="bottom">
+                            <span class="tag">Work & Career</span>
+                            <a href="#">Edit your post</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="../PICTURE/main3.png" alt="">
+                    <div class="content">
+                        <p class="date">Date: 2025-02-23</p>
+                        <h3>Overthinking Everything</h3>
+                        <p class="desc">
+                            Lately, I have been overthinking everything, from small decisions to bigger life choices.I know I should trust myself
+                        </p>
+                        <div class="bottom">
+                            <span class="tag">Personal Thoughts</span>
+                            <a href="#">Edit your post</a>
+                        </div>
+                    </div>
+                </div>
+        
+        <div class="grid">
+
+                <div class="card">
+                    <img src="../PICTURE/main4.png" alt="">
+                    <div class="content">
+                        <p class="date">Date: 2025-02-16</p>
+                        <h3>How collaboration makes us better designers</h3>
+                        <p class="desc">
+                            Collaboration can make our teams stronger, and our individual designs better.
+                        </p>
+                        <div class="bottom">
+                            <span class="tag">Work & Career</span>
+                            <a href="#">Edit your post</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="../PICTURE/main5.png" alt="">
+                    <div class="content">
+                        <p class="date">Date: 2025-02-05</p>
+                        <h3>Podcast: Creating a better CX Community</h3>
+                        <p class="desc">
+                            Starting a community doesn’t need to be complicated, but how do you get star?
+                        </p>
+                        <div class="bottom">
+                            <span class="tag">Emotions & Feelings</span>
+                            <a href="#">Edit your post</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="../PICTURE/main6.png" alt="">
+                    <div class="content">
+                        <p class="date">Date: 2025-02-15</p>
+                        <h3>Our top 10 Javascript frameworks to use</h3>
+                        <p class="desc">
+                            JavaScript frameworks make development easy with extensive features and functionalities.
+                        </p>
+                        <div class="bottom">
+                            <span class="tag">Work & Career</span>
+                            <a href="#">Edit your post</a>
+                        </div>
+                    </div>
+                </div>
+    </section>
+    <div id="menu">
+        <button><i class="fa-solid fa-arrow-left"> </i>Previous</button>
+        <p>1/10</p>
+        <button>Next<i class="fa-solid fa-arrow-right"> </i></button>
+    </div>
+    
+    <footer class="footer">
+    <div class="footer-container">
+
+        <div class="col logo">
+            <h2>MY BLOG</h2>
+        </div>
+
+        <div class="col about">
+            <h4>About</h4>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Nullam dictum aliquet accumsan porta lectus ridiculus in mattis.
+                Netus sodales in volutpat ullamcorper amet adipiscing fermentum.
+            </p>
+        </div>
+
+        <div class="col">
+            <h4>Contact</h4>
+            <p>(+84)335475611</p>
+            <p>Blog12@gmail.com</p>
+            <p>53B,not real,VietNam</p>
+            <p></p>
+        </div>
+
+    </div>
+
+    <div class="social">
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-github"></i> 
+    </div>
+</footer>
+<script src="../JS/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rikkei_Edu_Blog</title>
+    <link rel="stylesheet" href="../CSS/FullDetail.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <header>
+    <img src="../PICTURE/Logo.png" alt="">
+
+    <div class="user" id="user-menu">
+        <img src="../PICTURE/avatar.jpg" />
+
+        <div class="dropdown">
+            <div class="user-info">
+                <img src="../PICTURE/avatar.jpg" />
+                <div>
+                    <strong id="userName"></strong>
+                    <p id="userEmail"></p>
+                </div>
+            </div>
+            <ul>
+                <li>View profile</li>
+                <li>Update profile picture</li>
+                <li>Change password</li>
+                <li id="logoutBtn">Log out</li>
+            </ul>
+        </div>
+    </div>
+</header>
+    <section>
+        <div class="post">
+            <a href="landing.html" id="return"><i class="fa-solid fa-arrow-left"></i> BACK</a>
+            <div class="post-header">
+                <div class="avatar">
+                    <img src="../PICTURE/avatar.jpg" alt="">
+                </div>
+                <div class="user-infos">
+                <div class="username"></div>
+                <div class="time"></div>
+                </div>
+            </div>
+
+            <div class="post-content">
+            </div>
+
+            <div class="post-image">
+                <img src="" alt="This is a placeholder">
+            </div>
+
+            <div class="actions">
+                <div class="action-btn"><i class="fa-regular fa-comment"></i>Comment</div>
+                <div class="action-btn"><i class="fa-solid fa-share"></i>Share</div>
+            </div>
+        </div>
+    </section>
+
+    <div class="posts">
+        <div class="comment-input">
+                <div class="avatars small"></div>
+                <input type="text" id="inputComment" placeholder="Write comment...">
+                <button onclick="addComment()">Send</button>
+        </div>
+        <div id="commentSection" class="comments">
+            
+            <div class="comment reply">
+                <div class="avatars small"></div>
+                <div class="bubble">
+                    <div class="name">Username</div>
+                    <div class="text">This is a placeholder</div>
+                    <div class="meta">reply</div>
+                </div>
+                <div class="delete-btn" onclick="deleteComment(this)"><i class="fa-regular fa-trash-can"></i></div>
+            </div>
+        </div>
+    </div>
+    <script src="../JS/fulldetail.js"></script>
+</body>

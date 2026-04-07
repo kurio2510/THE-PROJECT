@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - R_Blog</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="../CSS/login.css" />
+  </head>
+  <body>
+    <section class="login-section">
+      <div class="container-fluid">
+        <div class="row-container">
+          <div class="image-column">
+            <img src="https://mdbcdn.b-cdn.net/img/Photos/new-templates/bootstrap-login-form/draw2.webp" 
+                 class="img-fluid" alt="Sample image">
+          </div>
+
+          <div class="form-column">
+            <div class="social-login">
+              <p class="lead">Sign in with</p>
+              <button type="button" class="btn-social"><i class="fab fa-facebook-f"></i></button>
+              <button type="button" class="btn-social"><i class="fab fa-twitter"></i></button>
+              <button type="button" class="btn-social"><i class="fab fa-linkedin-in"></i></button>
+            </div>
+
+            <div class="divider">
+              <span>Or</span>
+            </div>
+
+            <form id="loginForm">
+              <div class="input-group">
+                <input type="email" id="email" class="input-field" placeholder="Enter a valid email address" required />
+                <label class="input-label" for="email">Email address</label>
+              </div>
+
+              <div class="input-group">
+                <input type="password" id="password" class="input-field" placeholder="Enter password" required />
+                <label class="input-label" for="password">Password</label>
+              </div>
+
+              <div class="form-footer">
+                <button type="submit" class="btn-login">Login</button>
+                <p class="register-link">Don't have an account? <a href="register.html">Register</a></p>
+                <a href="landing.html">Back to home</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <footer class="login-footer">
+        <div class="footer-content">
+          <div class="copyright">
+            Copyright © 2026. All rights reserved.
+          </div>
+          <div class="footer-social">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-google"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </footer>
+    </section>
+
+    <script src="../JS/login.js"></script>
+  </body>
+</html>

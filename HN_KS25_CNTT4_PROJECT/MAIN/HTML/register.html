@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Join our community</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="../CSS/register.css" />
+  </head>
+  <body>
+    <div class="register-wrapper">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      
+      <div class="main-layout">
+        <div class="spacer-side"></div>
+
+        <div class="form-card">
+          <form id="registerForm">
+            <div class="name-row">
+              <div class="input-unit">
+                <input type="text" id="First_name" required />
+                <label for="First_name">First name</label>
+              </div>
+              <div class="input-unit">
+                <input type="text" id="Last_name" required />
+                <label for="Last_name">Last name</label>
+              </div>
+            </div>
+
+            <div class="input-unit full-width">
+              <input type="email" id="email" required />
+              <label for="email">Email address</label>
+            </div>
+
+            <div class="input-unit full-width">
+              <input type="password" id="password" required minlength="6" />
+              <label for="password">Password</label>
+            </div>
+
+            <div class="input-unit full-width">
+              <input type="password" id="confirmPassword" required />
+              <label for="confirmPassword">Confirm Password</label>
+            </div>
+
+            <div class="action-area">
+              <button type="submit" class="btn-signup">Sign up</button>
+              <p class="footer-link">
+                <strong>Already have an account?</strong> <a href="login.html">login</a>
+                <a href="landing.html">Back to home</a>
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script src="../JS/register.js"></script>
+  </body>
+</html>

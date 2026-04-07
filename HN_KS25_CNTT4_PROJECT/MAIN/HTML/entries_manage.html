@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manage Entries</title>
+    <link rel="stylesheet" href="./../css/entries_manage.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </head>
+  <body>
+    <div class="main-container">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <nav>
+          <a href="../HTML/users_manage.html" class="nav-item">
+            <img src="../PICTURE/Users_Group.png" alt="Manage Users" />
+            <span>Manage Users</span>
+          </a>
+
+          <a href="../HTML/entries_manage.html" class="nav-item active">
+            <img src="../PICTURE/Book.png" alt="Manage Entries" />
+            <span>Manage Entries</span>
+          </a>
+
+          <a href="../HTML/article_manage.html" class="nav-item">
+            <img src="../PICTURE/Book_Open.png" alt="Manage Article" />
+            <span>Manage Article</span>
+          </a>
+
+          <a href="../HTML/login.html" class="nav-item logout">
+            <img src="../PICTURE/Log_Out.png" alt="Log out" />
+            <span>Log out</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Main Content -->
+      <div class="main-content">
+        <!-- Top Bar -->
+        <div class="top-bar">
+          <div class="search-bar">
+            <input type="text" placeholder="Search Article Categories" />
+          </div>
+          <div class="user-info">
+            <div class="icon">
+              <i class="fa-regular fa-envelope"></i>
+              <i class="fa-regular fa-bell"></i>
+            </div>
+            <div class="user">
+              <img
+                src="../PICTURE/avatar.jpg"
+                alt="User Avatar"
+                class="user-avatar"
+              />
+
+              <div class="dropdown">
+                <div class="user-info">
+                  <img src="../PICTURE/avatar.jpg" />
+                  <div>
+                    <strong>Rikkei</strong>
+                    <p>rikkei@gmail.com</p>
+                  </div>
+                </div>
+                <ul>
+                  <li>View profile</li>
+                  <li>Update profile picture</li>
+                  <li>Change password</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+          <h2>
+            <span class="folder-icon">📁</span>
+            Manage Categories
+          </h2>
+
+          <!-- Add Category -->
+          <div class="add-category">
+            <label for="category-name">Category Name:</label>
+            <input
+              type="text"
+              id="category-name"
+              placeholder="Enter category name"
+              required
+            />
+            <button class="add-btn">Add Category</button>
+          </div>
+
+          <!-- Category List -->
+          <h3>📋 Category List</h3>
+          <div class="category-list">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Category Name</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="../JS/entries_manage.js"></script>
+    <script src="../JS/common.js"></script>
+  </body>
+</html>
